@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>107 AI Skills — Tu Claude Code al 100%</title>
+<meta name="description" content="107 skills que hacen que tu Claude Code trabaje al 100%. Se instalan en 2 minutos. $5 pago unico.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#06060b;color:#eeeef5;font-family:'Inter',sans-serif;line-height:1.7}
+.w{max-width:720px;margin:0 auto;padding:0 24px}
+
+/* HERO */
+.hero{text-align:center;padding:72px 0 48px}
+.hero .tag{display:inline-block;background:rgba(0,229,192,0.1);border:1px solid rgba(0,229,192,0.2);color:#00e5c0;padding:6px 18px;border-radius:50px;font-size:12px;font-weight:600;letter-spacing:1px;margin-bottom:28px}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:46px;font-weight:700;line-height:1.1;margin-bottom:20px}
+.hero h1 .hl{background:linear-gradient(135deg,#7c6cf0,#00e5c0);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero .sub{color:#9595b0;font-size:18px;max-width:540px;margin:0 auto;line-height:1.6}
+.hero .sub b{color:#eeeef5}
+
+/* CTA BUTTON */
+.cta{display:inline-block;background:linear-gradient(135deg,#7c6cf0,#00e5c0);color:#fff;padding:16px 40px;border-radius:14px;text-decoration:none;font-size:17px;font-weight:700;margin-top:28px;transition:transform 0.2s,box-shadow 0.2s}
+.cta:hover{transform:scale(1.03);box-shadow:0 8px 32px rgba(124,108,240,0.3)}
+.cta-note{color:#9595b0;font-size:11px;margin-top:12px}
+
+/* PROOF BAR */
+.proof{display:flex;justify-content:center;gap:32px;margin:40px 0;flex-wrap:wrap}
+.proof-item{text-align:center}
+.proof-item .n{font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;color:#00e5c0}
+.proof-item .l{font-size:10px;color:#9595b0;text-transform:uppercase;letter-spacing:1.5px}
+
+/* SECTIONS */
+.section{margin:56px 0}
+.section h2{font-family:'Space Grotesk',sans-serif;font-size:30px;text-align:center;margin-bottom:12px}
+.section .sub2{text-align:center;color:#9595b0;font-size:15px;margin-bottom:28px}
+
+/* BEFORE/AFTER */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:32px 0}
+.ba-box{border-radius:14px;padding:28px;text-align:center}
+.ba-box.bad{background:rgba(255,107,157,0.05);border:1px solid rgba(255,107,157,0.12)}
+.ba-box.good{background:rgba(0,229,192,0.05);border:1px solid rgba(0,229,192,0.12)}
+.ba-box .icon{font-size:36px;margin-bottom:8px}
+.ba-box h3{font-size:15px;font-weight:700;margin-bottom:10px}
+.ba-box.bad h3{color:#ff6b9d}
+.ba-box.good h3{color:#00e5c0}
+.ba-box ul{list-style:none;text-align:left;font-size:13px;color:#9595b0;line-height:2}
+.ba-box ul li::before{content:"• ";font-weight:700}
+.ba-box.bad ul li::before{color:#ff6b9d}
+.ba-box.good ul li::before{color:#00e5c0}
+
+/* CATEGORY CARDS */
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cat{background:#0d0d16;border:1px solid #1e1e35;border-radius:14px;padding:22px;transition:border-color 0.3s}
+.cat:hover{border-color:rgba(124,108,240,0.3)}
+.cat .icon{font-size:28px;margin-bottom:8px}
+.cat h4{font-size:15px;font-weight:700;margin-bottom:4px}
+.cat .count{color:#00e5c0;font-size:12px;font-weight:600;margin-bottom:6px}
+.cat p{font-size:12px;color:#9595b0;line-height:1.5}
+
+/* INCLUDES */
+.inc{display:flex;flex-direction:column;gap:12px}
+.inc-item{display:flex;align-items:flex-start;gap:14px;padding:16px 20px;background:#0d0d16;border:1px solid #1e1e35;border-radius:12px}
+.inc-item .check{color:#00e5c0;font-size:20px;font-weight:700;flex-shrink:0;margin-top:2px}
+.inc-item .text{font-size:14px}
+.inc-item .text span{color:#9595b0;font-size:12px;display:block;margin-top:3px}
+
+/* HOW IT WORKS */
+.steps{display:flex;flex-direction:column;gap:16px;counter-reset:step}
+.step{display:flex;align-items:flex-start;gap:16px;padding:20px;background:#0d0d16;border:1px solid #1e1e35;border-radius:12px;counter-increment:step}
+.step::before{content:counter(step);font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;color:#7c6cf0;min-width:32px;height:32px;display:flex;align-items:center;justify-content:center;background:rgba(124,108,240,0.1);border-radius:8px;flex-shrink:0}
+.step .text{font-size:14px}
+.step .text strong{color:#eeeef5;display:block;margin-bottom:2px}
+.step .text span{color:#9595b0;font-size:13px}
+
+/* PRICE */
+.price-box{text-align:center;margin:56px 0;padding:48px 32px;background:linear-gradient(135deg,rgba(124,108,240,0.06),rgba(0,229,192,0.06));border:2px solid #7c6cf0;border-radius:20px}
+.price-box h2{font-family:'Space Grotesk',sans-serif;font-size:28px;margin-bottom:4px}
+.price-box .compare{color:#9595b0;font-size:14px;margin-bottom:20px}
+.price-box .compare s{color:#ff6b9d}
+.price-box .price{font-family:'Space Grotesk',sans-serif;font-size:64px;font-weight:700;color:#00e5c0}
+.price-box .price span{font-size:22px;color:#9595b0;font-weight:400}
+.price-box .once{color:#9595b0;font-size:14px;margin-bottom:24px}
+.price-box .secure{margin-top:16px;font-size:11px;color:#9595b0}
+
+/* OBJECTIONS */
+.objections{display:flex;flex-direction:column;gap:12px}
+.obj{padding:16px 20px;border-bottom:1px solid #1e1e35}
+.obj h4{font-size:15px;font-weight:600;margin-bottom:6px;cursor:pointer}
+.obj p{font-size:13px;color:#9595b0;line-height:1.7}
+
+/* FINAL CTA */
+.final-cta{text-align:center;margin:48px 0;padding:40px}
+.final-cta h2{font-family:'Space Grotesk',sans-serif;font-size:26px;margin-bottom:8px}
+.final-cta p{color:#9595b0;font-size:14px;margin-bottom:24px}
+
+/* FOOTER */
+.footer{text-align:center;padding:40px 0;border-top:1px solid #1e1e35;margin-top:48px}
+.footer p{color:#9595b0;font-size:11px;margin-top:4px}
+
+@media(max-width:600px){
+.hero h1{font-size:32px}
+.ba,.cats{grid-template-columns:1fr}
+.price-box .price{font-size:48px}
+.proof{gap:20px}
+}
+</style>
+</head>
+<body>
+
+<div class="w">
+
+<!-- HERO — Value prop in 5 seconds -->
+<div class="hero">
+<div class="tag">107 skills probados en produccion</div>
+<h1>Tu Claude Code solo funciona al <span class="hl">20%</span></h1>
+<p class="sub">Estos 107 skills activan el otro 80%. <b>Copias 1 carpeta y tu IA cambia para siempre.</b> Se instalan en 2 minutos.</p>
+<a href="https://payable.link/f/f8SPnReTdm" class="cta">Descargar 107 skills — $5</a>
+<div class="cta-note">Pago unico. Descarga inmediata. Sin suscripcion.</div>
+</div>
+
+<!-- PROOF BAR -->
+<div class="proof">
+<div class="proof-item"><div class="n">107</div><div class="l">Skills instalables</div></div>
+<div class="proof-item"><div class="n">8</div><div class="l">Categorias</div></div>
+<div class="proof-item"><div class="n">2 min</div><div class="l">Instalacion</div></div>
+<div class="proof-item"><div class="n">$0</div><div class="l">Costo mensual</div></div>
+</div>
+
+<!-- BEFORE / AFTER — Problem agitation -->
+<div class="section">
+<h2>La diferencia es brutal</h2>
+<div class="ba">
+<div class="ba-box bad">
+<div class="icon">😐</div>
+<h3>Claude Code de fabrica</h3>
+<ul>
+<li>Fuentes genericas (Arial, Roboto)</li>
+<li>Adivina en vez de investigar</li>
+<li>Bugs que tu tienes que encontrar</li>
+<li>Funciones obsoletas en el codigo</li>
+<li>Cada chat empieza de cero</li>
+<li>Trabaja solo, 1 tarea a la vez</li>
+</ul>
+</div>
+<div class="ba-box good">
+<div class="icon">🚀</div>
+<h3>Claude Code + estos skills</h3>
+<ul>
+<li>Tipografia premium, efectos profesionales</li>
+<li>Debugging con evidencia real</li>
+<li>Testeo visual automatico hasta 0 bugs</li>
+<li>Doc siempre actualizada de cada libreria</li>
+<li>Aprende de errores, no los repite</li>
+<li>5-10 agentes trabajando en paralelo</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- 8 CATEGORIES -->
+<div class="section">
+<h2>107 skills en 8 categorias</h2>
+<p class="sub2">Cada skill con prompt exacto + comando de instalacion</p>
+<div class="cats">
+<div class="cat">
+<div class="icon">💻</div>
+<h4>Codigo mejor</h4>
+<div class="count">13 skills</div>
+<p>Webs premium, debugging inteligente, testeo visual, componentes listos, deploy automatico</p>
+</div>
+<div class="cat">
+<div class="icon">🤖</div>
+<h4>Automatizacion</h4>
+<div class="count">12 skills</div>
+<p>Crear tus propios skills, multi-agentes, auto-mejora, seguridad, verificacion, ahorro de tokens</p>
+</div>
+<div class="cat">
+<div class="icon">🔧</div>
+<h4>Desarrollo avanzado</h4>
+<div class="count">19 skills</div>
+<p>Hooks, comandos, plugins, MCP servers, agentes, code review, git worktrees, planificacion</p>
+</div>
+<div class="cat">
+<div class="icon">📣</div>
+<h4>Marketing</h4>
+<div class="count">40 skills</div>
+<p>SEO, copywriting, funnels, email, ads, pricing, lanzamiento, leads, analytics, social media</p>
+</div>
+<div class="cat">
+<div class="icon">📄</div>
+<h4>Documentos</h4>
+<div class="count">7 skills</div>
+<p>PDF, Excel, Word, PowerPoint — crear, editar, merge, OCR, formulas reales, co-escribir</p>
+</div>
+<div class="cat">
+<div class="icon">🎨</div>
+<h4>Diseno</h4>
+<div class="count">6 skills</div>
+<p>Arte visual, posters, 80 fuentes, temas profesionales, brand, playgrounds interactivos</p>
+</div>
+<div class="cat">
+<div class="icon">🎬</div>
+<h4>Contenido</h4>
+<div class="count">4 skills</div>
+<p>Descargar videos, transcribir audio, Remotion para videos programaticos, comunicaciones</p>
+</div>
+<div class="cat">
+<div class="icon">🔌</div>
+<h4>Integraciones</h4>
+<div class="count">5 skills</div>
+<p>n8n workflows, push notifications, math solver, knowledge base</p>
+</div>
+</div>
+</div>
+
+<!-- WHAT YOU GET — Specificity -->
+<div class="section">
+<h2>Que recibes exactamente</h2>
+<div class="inc">
+<div class="inc-item"><span class="check">✓</span><div class="text"><strong>107 archivos SKILL.md listos para instalar</strong><span>Solo copias la carpeta a ~/.claude/skills/ y funciona inmediato. Sin configurar nada.</span></div></div>
+<div class="inc-item"><span class="check">✓</span><div class="text"><strong>67 skills de productividad, codigo, diseno y automatizacion</strong><span>Debugging, testeo visual, code review, hooks, plugins, MCP servers, agentes, y mas.</span></div></div>
+<div class="inc-item"><span class="check">✓</span><div class="text"><strong>40 skills de marketing profesional</strong><span>Copywriting, SEO, ads, funnels, email sequences, pricing, launch strategy, analytics.</span></div></div>
+<div class="inc-item"><span class="check">✓</span><div class="text"><strong>Guia visual premium con todos los skills</strong><span>Descripcion + prompt exacto + comando de instalacion + link de GitHub de cada skill.</span></div></div>
+<div class="inc-item"><span class="check">✓</span><div class="text"><strong>Instalador automatico (Windows + Mac + Linux)</strong><span>Doble click en instalar.bat (Windows) o instalar.sh (Mac) y se instalan todos en 30 segundos.</span></div></div>
+<div class="inc-item"><span class="check">✓</span><div class="text"><strong>Seccion "Empieza aqui: Top 5"</strong><span>No te abrumes con 107 — empieza con estos 5 y nota la diferencia desde el primer dia.</span></div></div>
+</div>
+</div>
+
+<!-- HOW IT WORKS — Remove friction -->
+<div class="section">
+<h2>Se instala en 2 minutos</h2>
+<p class="sub2">No necesitas ser experto. Son 3 pasos.</p>
+<div class="steps">
+<div class="step"><div class="text"><strong>Descarga el ZIP</strong><span>Pagas $5, recibes el archivo al instante. 975 KB, se descarga en 1 segundo.</span></div></div>
+<div class="step"><div class="text"><strong>Doble click en el instalador</strong><span>instalar.bat en Windows, instalar.sh en Mac. Se copian los 107 skills a tu Claude Code automaticamente.</span></div></div>
+<div class="step"><div class="text"><strong>Abre Claude Code y prueba</strong><span>Escribi "crea un dashboard moderno" y vas a ver la diferencia. Tipografia premium, efectos, estructura profesional.</span></div></div>
+</div>
+</div>
+
+<!-- PRICE — Anchoring -->
+<div class="price-box">
+<h2>Todo esto por menos que un cafe</h2>
+<div class="compare">Una agencia cobra <s>$5,000</s> por una pagina web. Este pack te da las mismas herramientas.</div>
+<div class="price">$5 <span>USDC</span></div>
+<div class="once">Pago unico. Sin suscripcion. Sin costos ocultos. Sin renovacion.</div>
+<a href="https://payable.link/f/f8SPnReTdm" class="cta">Descargar 107 skills ahora</a>
+<div class="secure">🔒 Pago seguro con crypto (USDC en Base) via payable.link — descarga inmediata</div>
+</div>
+
+<!-- OBJECTION HANDLING — FAQ -->
+<div class="section">
+<h2>Preguntas frecuentes</h2>
+<div class="objections">
+<div class="obj">
+<h4>Que necesito para usar estos skills?</h4>
+<p>Solo Claude Code instalado (npm install -g @anthropic-ai/claude-code). Los skills funcionan con cualquier plan — gratis o de pago.</p>
+</div>
+<div class="obj">
+<h4>Como se instalan?</h4>
+<p>Descomprimes el ZIP, haces doble click en el instalador, y en 30 segundos tienes los 107 skills listos. Tambien puedes copiar la carpeta manualmente si prefieres.</p>
+</div>
+<div class="obj">
+<h4>Que es USDC y como pago?</h4>
+<p>USDC es una criptomoneda estable que siempre vale $1 USD. Necesitas una wallet como MetaMask (gratis). El pago es instantaneo, seguro y sin intermediarios.</p>
+</div>
+<div class="obj">
+<h4>Y si no se nada de crypto?</h4>
+<p>Instala MetaMask en tu celular (gratis en App Store/Play Store), crea una wallet en 1 minuto, y paga desde ahi. Es como pagar con una app — solo que usa crypto.</p>
+</div>
+<div class="obj">
+<h4>Como se que no es malware?</h4>
+<p>Todos los skills son archivos de texto (Markdown). No hay codigo ejecutable peligroso. Ademas, el pack incluye Security Audit — un skill que escanea otros skills buscando codigo malicioso antes de instalarlos.</p>
+</div>
+<div class="obj">
+<h4>Puedo crear mis propios skills?</h4>
+<p>Si. El pack incluye Skill Creator — un skill que crea otros skills. Describile la habilidad que necesitas y te genera todo automaticamente.</p>
+</div>
+<div class="obj">
+<h4>Funcionan con la version gratis de Claude?</h4>
+<p>Si. Los skills son archivos SKILL.md que funcionan con cualquier plan de Claude Code.</p>
+</div>
+<div class="obj">
+<h4>Que pasa despues de pagar?</h4>
+<p>Recibes el archivo ZIP inmediatamente. Lo descomprimes, ejecutas el instalador, y en 2 minutos tu Claude Code tiene 107 skills nuevos. No dependes de nadie.</p>
+</div>
+</div>
+</div>
+
+<!-- FINAL CTA — Last chance -->
+<div class="final-cta">
+<h2>Tu IA puede ser 5x mejor desde hoy</h2>
+<p>107 skills. 8 categorias. Se instalan en 2 minutos. $5 por las herramientas que cambian como trabajas.</p>
+<a href="https://payable.link/f/f8SPnReTdm" class="cta">Descargar ahora — $5</a>
+<div class="cta-note">Pago unico. Descarga inmediata.</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+<p><strong>107 AI Skills</strong> — Edicion 2026</p>
+<p>Skills probados en produccion. No teoria, no hype. Solo herramientas que funcionan.</p>
+</div>
+
+</div>
+</body>
+</html>
